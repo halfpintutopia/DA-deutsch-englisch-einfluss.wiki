@@ -57,3 +57,8 @@
   - Force push if needed
     - `git push --force origin main`
 
+---
+
+## References
+
+- [GitHub CLI Documentation](https://cli.github.com/manual/)
