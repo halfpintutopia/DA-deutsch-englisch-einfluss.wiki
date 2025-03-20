@@ -36,3 +36,24 @@
 3. **Verify**
   - `git remote -v`
   - `git push origin main`
+
+---
+
+## Squashing
+
+### Option 1 - Squash Last N Commits into One (Interactive Rebase)
+
+- `git rebase -i HEAD~N`
+  - Replace `N` with the number of commits you want to squash
+- Opens the interactive editor, and then change "pick" to "squash" (or "s")
+- Edit the commit message
+- Save to finish
+
+### Option 2 - Squash All Commits into One (Reset and Amend)
+
+- To squash **all** commits into one
+  - `git reset --soft $(git rev-list --max-parents=0 HEAD)`
+  - `git commit -m "New squashed commit message"`
+  - Force push if needed
+    - `git push --force origin main`
+
