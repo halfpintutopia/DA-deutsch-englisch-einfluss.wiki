@@ -6,6 +6,8 @@
   - `brew install gh`
 - Authenticate with GitHub
   - `gh auth login`
+- Test connection with SSH
+  - `ssh -T git@github.com`
 
 ---
 
