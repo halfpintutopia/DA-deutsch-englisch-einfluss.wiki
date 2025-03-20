@@ -1,6 +1,6 @@
 ## Create a GitHub Repo with SSH
 
-**Before initialising: **
+**Before initialising**:
 
 - Install [GitHub CLI](https://cli.github.com/) 
   - `brew install gh`
