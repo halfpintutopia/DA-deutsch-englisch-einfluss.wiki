@@ -16,7 +16,7 @@
   - `git add .`
   - `git commit -m "Initial commit"`
 2. **Create a GitHub Repository** 
-  - `gh repo create <repo_name> --public --source=. --push --remote=ssh`
+  - `gh repo create <repo_name> --public --source=. --push --remote=origin`
     + `--public` or `--private`
     + `--source=.` create from the current directory
     + `--push` automatically pushes local commits
@@ -36,6 +36,18 @@
 3. **Verify**
   - `git remote -v`
   - `git push origin main`
+
+---
+
+## Fix the remote repository URL
+
+```
+# check remote configuration
+git remote -v
+
+# remote the remote nae and add the correct origin name
+git remote remove old_name && git remote add new_name git@github.com:<username>/<new-repo-name>.git
+```
 
 ---
 
